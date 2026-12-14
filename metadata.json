@@ -1,0 +1,6 @@
+{
+  "name": "TugasPintar",
+  "description": "Satu Platform. Semua Tugas. Lebih Teratur. Platform manajemen tugas kuliah untuk mahasiswa, dosen, dan admin.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
